@@ -4,9 +4,9 @@ using namespace std;
 
 int main()
 {
-    double celsius, fahrenheit;
+    double celsius=25,fahrenheit;
 
-    cout << "Enter temperature in Celsius: ";
+    cout << "Enter temperature in Celsius= ";
     cin >> celsius;
 
     fahrenheit = (celsius * 9 / 5) + 32;
