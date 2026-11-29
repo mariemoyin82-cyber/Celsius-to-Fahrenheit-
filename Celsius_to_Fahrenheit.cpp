@@ -3,8 +3,7 @@
 
 int main()
 {
-    double celsius, fahrenheit;
-
+    double celsius,fahrenheit;
     std::cout << "Enter temperature in Celsius: ";
     std::cin >> celsius;
 
