@@ -1,17 +1,18 @@
 #include <iostream>
-using namespace std;
+#include <iomanip>
 
 int main()
 {
     double celsius, fahrenheit;
 
-    cout << "Enter temperature in Celsius = ";
-    cin >> celsius;
+    std::cout << "Enter temperature in Celsius: ";
+    std::cin >> celsius;
 
     fahrenheit = (celsius * 9.0 / 5.0) + 32;
 
-    cout << "Temperature in Fahrenheit is: "
-         << fahrenheit << endl;
+    std::cout << std::fixed << std::setprecision(2);
+    std::cout << "Temperature in Fahrenheit is: "
+              << fahrenheit << std::endl;
 
     return 0;
 }
